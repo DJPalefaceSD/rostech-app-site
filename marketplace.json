@@ -1,0 +1,172 @@
+{
+  "name": "rostech",
+  "description": "Small mods for Claude Code, for working at a glance. Install: /plugin marketplace add https://rostech.app/marketplace.json",
+  "owner": {
+    "name": "Rostech",
+    "url": "https://rostech.app"
+  },
+  "plugins": [
+    {
+      "name": "gas-gauge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/gas-gauge"
+      },
+      "description": "A fuel gauge above the prompt: how much of your Claude plan is left, and when it refills."
+    },
+    {
+      "name": "speedometer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/speedometer"
+      },
+      "description": "A speedometer above the prompt: how full the context window is, from 0 to MAX."
+    },
+    {
+      "name": "sticky-note",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/sticky-note"
+      },
+      "description": "A note above the prompt that stays until you clear it."
+    },
+    {
+      "name": "radio",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/radio"
+      },
+      "description": "A chime when Claude finishes a long turn, so you can look away."
+    },
+    {
+      "name": "hands-off",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/hands-off"
+      },
+      "description": "Files you mark as yours: Claude cannot edit them until you hand them back."
+    },
+    {
+      "name": "odometer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/odometer"
+      },
+      "description": "An odometer above the prompt: how long this session has run and what it has cost."
+    },
+    {
+      "name": "clip",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/clip"
+      },
+      "description": "Put text on your clipboard from the prompt, cleaned of terminal clutter."
+    },
+    {
+      "name": "pop",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/pop"
+      },
+      "description": "Open a link or a file in its own window, straight from the prompt."
+    },
+    {
+      "name": "shot",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/shot"
+      },
+      "description": "Hand Claude the picture on your clipboard in one command."
+    },
+    {
+      "name": "pin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/pin"
+      },
+      "description": "A short to-do list pinned above the prompt, ticked off with one click."
+    },
+    {
+      "name": "logo",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/logo"
+      },
+      "description": "Your own logo on the dash above the prompt, drawn in coloured blocks."
+    },
+    {
+      "name": "tach",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/tach"
+      },
+      "description": "A tachometer above the prompt: how fast you are burning tokens, over a window you choose."
+    },
+    {
+      "name": "valet-mode",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/valet-mode"
+      },
+      "description": "A look-only mode for someone else at your PC: Claude can read and answer, but cannot change anything."
+    },
+    {
+      "name": "bumper-sticker",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/bumper-sticker"
+      },
+      "description": "Your own words on the busy line while Claude works, in place of Baking, Brewing and the rest."
+    },
+    {
+      "name": "horn",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/horn"
+      },
+      "description": "One chord to send now: /horn sets Ctrl+X Ctrl+X to send a waiting message right away, like a tap on the horn, and the hint under the prompt says so."
+    },
+    {
+      "name": "rostech-glovebox",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/glovebox"
+      },
+      "description": "Keeps the notes that matter in the glovebox, and hands them back to Claude after it compacts its memory. Text notes only."
+    },
+    {
+      "name": "rostech-dashboard",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/dashboard"
+      },
+      "description": "A Dashboard button above the prompt that opens a panel you fill yourself: effort, helper model, launch buttons and a status row. Fully customisable."
+    },
+    {
+      "name": "rostech-key-fob",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/key-fob"
+      },
+      "description": "Three one-word keywords: CLIP puts a value on your clipboard, POP opens a result in a new browser window, RESTATE says the last thing again, shorter."
+    }
+  ]
+}
