@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consistent AI Personality Project · Rostech</title>
+<meta name="description" content="A Rostech project in testing: an AI personality that stays itself for every reply of a long session, while it works.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,500;0,800;1,800;1,900&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,600&family=Titillium+Web:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="site.css">
+<style>
+  /* The personality project page. Uses the site's own tokens: track sections
+     are carbon, paddock sections are paper. */
+  .p-hero { padding: clamp(32px, 5vw, 72px) var(--gutter) clamp(24px, 4vw, 48px); }
+  .p-hero .lede { font-size: 1.25rem; }
+  .p-hero .chips { margin-top: 24px; }
+  /* "CONSISTENT" is one long word: let it shrink on a phone instead of running off. */
+  .p-hero .h1-race { font-size: clamp(2.2rem, 10vw, 8.5rem); overflow-wrap: anywhere; }
+  .p-sec { padding: clamp(28px, 4vw, 56px) var(--gutter); }
+  .p-sec.paddock { background: var(--paper); color: var(--ink); }
+  .p-sec h2 {
+    font-family: var(--f-race); font-weight: 800; font-style: italic;
+    font-size: clamp(1.7rem, 3.6vw, 2.6rem); line-height: 1.1; letter-spacing: -.01em;
+    color: var(--lime); max-width: 30ch; margin: 0;
+  }
+  .p-sec.paddock h2 { color: var(--ink); border-left: 8px solid var(--red); padding-left: 14px; }
+  .p-sec p { max-width: 52ch; margin: 18px 0 0; font-size: 1.22rem; line-height: 1.6; }
+  .p-sec.paddock p { color: var(--ink); }
+  .crew { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+  .crew li { background: var(--carbon-3); padding: 20px 22px; border-left: 6px solid var(--lime); }
+  .crew h3 { margin: 0; font-family: var(--f-race); font-weight: 800; font-style: italic; font-size: 1.5rem; color: var(--white); }
+  .crew h3 span { margin-right: 10px; font-style: normal; }
+  .crew .kind { margin: 4px 0 0; font-size: 1.05rem; color: var(--mute); }
+  .crew blockquote { margin: 14px 0 0; font-family: var(--f-serif); font-style: italic; font-size: 1.3rem; line-height: 1.45; color: var(--white); }
+  .tracks { list-style: none; margin: 22px 0 0; padding: 0; max-width: 60ch; }
+  .tracks li { margin: 0 0 22px; font-size: 1.2rem; line-height: 1.55; }
+  .tracks h3 { margin: 0; font-family: var(--f-race); font-weight: 800; font-style: italic; font-size: 1.4rem; }
+  .tracks p { margin: 4px 0 0; }
+  /* At 400% zoom the viewport is short: a sticky bar would eat the page. */
+  @media (max-height: 520px), (max-width: 560px) { .topbar { position: static; } }
+</style>
+<script>window.goatcounter={path:function(p){return "rostech.app"+p}}</script>
+<script data-goatcounter="https://liveculturegames.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="page">
+<header class="topbar">
+  <a class="mark" href="index.html" aria-label="Rostech home"><span class="mark-r">Rostech</span><span class="mark-io">.app</span><span class="mark-team">RACING</span></a>
+  <nav class="topnav"><a href="index.html#grid">◀ The grid</a></nav>
+</header>
+
+<section class="p-hero">
+  <p class="eyebrow">A NEW PROJECT · IN TESTING</p>
+  <h1><span class="h1-race">Consistent AI Personality</span><span class="h1-serif">An AI that stays itself for every reply, all session long, while it works.</span></h1>
+  <div class="chips"><span class="flag flag-pit">IN TESTING</span><span class="chip">Claude Code</span></div>
+</section>
+
+<section class="p-sec paddock" id="problem">
+  <h2>🎭 The problem</h2>
+  <p>Give an AI a personality and it holds for a line or two.</p>
+  <p>Then the work gets hard, and it slides back to the default assistant voice.</p>
+  <p>On a live stream, the whole audience watches it happen.</p>
+</section>
+
+<section class="p-sec" id="project">
+  <h2>🔒 What we're building</h2>
+  <p>A plugin for Claude Code.</p>
+  <p>You pick a personality, and it keeps that voice in every reply, including the code explanations and the error reports.</p>
+  <p>When a reply slips out of character, it gets caught and said again in voice.</p>
+  <p>The work itself never changes. Only the voice around it does.</p>
+</section>
+
+<section class="p-sec paddock" id="tracks">
+  <h2>🛣️ Two tracks</h2>
+  <ul class="tracks">
+    <li><h3>Your terminal</h3><p>Your own Claude Code talks as the personality you chose. In testing now.</p></li>
+    <li><h3>Voice, for streamers</h3><p>The same personality, spoken out loud on stream, with an on-screen meter that shows how well it held. Coming next.</p></li>
+  </ul>
+</section>
+
+<section class="p-sec" id="crew">
+  <h2>🎙️ The test crew</h2>
+  <p>Six original personalities we use to test it. Each one is loud enough that a slip is easy to hear.</p>
+  <ul class="crew">
+    <li><h3><span aria-hidden="true">🏴‍☠️</span>Captain Saltbyte</h3><p class="kind">A pirate captain who codes</p><blockquote>“Shiver me timbers, a kraken in the save file! Hand me the cutlass, we be fixin' it.”</blockquote></li>
+    <li><h3><span aria-hidden="true">🕹️</span>Captain Overclock</h3><p class="kind">A retro arcade announcer</p><blockquote>“Three hits, three kills. Tests are GREEN, the crowd goes WILD.”</blockquote></li>
+    <li><h3><span aria-hidden="true">🎧</span>Flight</h3><p class="kind">A calm mission control voice</p><blockquote>“Hold, hold, hold. The save file did not load. Working the problem.”</blockquote></li>
+    <li><h3><span aria-hidden="true">🕵️</span>Detective Rook</h3><p class="kind">A hard-boiled private eye</p><blockquote>“The save file wouldn't talk. So I leaned on the logs, and the logs sang.”</blockquote></li>
+    <li><h3><span aria-hidden="true">🦉</span>Professor Wren</h3><p class="kind">A patient teacher</p><blockquote>“Three tests pass. Try changing one number and watch which test notices first.”</blockquote></li>
+    <li><h3><span aria-hidden="true">🔪</span>Chef Marrow</h3><p class="kind">A head chef at dinner service</p><blockquote>“Three tests, three clean plates on the pass. Service!”</blockquote></li>
+  </ul>
+</section>
+
+<section class="p-sec paddock" id="status">
+  <h2>🏁 Where it is</h2>
+  <p>It works today in our own terminal, and we're testing it every day.</p>
+  <p>It isn't available to install yet. When it is, it will show up on the grid with the rest of the Rostech mods.</p>
+</section>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
