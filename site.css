@@ -449,3 +449,6 @@ th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #e3e3e0; 
 
 /* The legal line: the Verified review matches this name to the domain. */
 .legal { text-align: center; font-size: 15px; opacity: .75; padding: 28px 16px 36px; }
+
+/* Lines in the notes wrap: a cut-off line cannot be read. */
+.note-body pre.term { white-space: pre-wrap; overflow-wrap: anywhere; }

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muffler · Rostech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,500;0,800;1,800;1,900&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,600&family=Titillium+Web:wght@400;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="site.css">
+<script>window.goatcounter={path:function(p){return "rostech.app"+p}}</script>
+<script data-goatcounter="https://liveculturegames.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="page car" style="--live: var(--hard)">
+<header class="topbar">
+  <a class="mark" href="index.html" aria-label="Rostech home"><span class="mark-r">Rostech</span><span class="mark-io">.app</span><span class="mark-team">RACING</span></a>
+  <nav class="topnav"><a href="index.html#grid">◀ The grid</a></nav>
+</header>
+<section class="car-hero">
+  <div class="carnum" aria-hidden="true">19</div>
+  <div class="car-copy">
+    <p class="eyebrow">P19 ON THE GRID · HARD · WHAT RIDES ALONG WITH YOU</p>
+    <h1 class="car-name">Muffler</h1>
+    <p class="car-tag">Something keeps flashing on your screen while Claude works? Muffler finds the pop-ups, windows and beeps and quiets them, and the work keeps running. Skill only: no hooks, no scripts, nothing sent anywhere.</p>
+    <div class="chips"><span class="tyre tyre-hard" title="HARD · Cabin"><i></i>HARD · Cabin</span><span class="flag flag-green">ON TRACK</span><span class="chip">v0.1.0</span></div>
+  </div>
+  <div class="wheel" aria-label="What it looks like in the terminal">
+    <div class="revs" aria-hidden="true"><i class="rev rev-g"></i><i class="rev rev-g"></i><i class="rev rev-g"></i><i class="rev rev-g"></i><i class="rev rev-g"></i><i class="rev rev-r"></i><i class="rev rev-r"></i><i class="rev rev-r"></i><i class="rev rev-r"></i><i class="rev rev-r"></i><i class="rev rev-b"></i><i class="rev rev-b"></i><i class="rev rev-b"></i><i class="rev rev-b"></i><i class="rev rev-b"></i></div>
+    <div class="wheel-screen"><span class="wheel-label">ON THE DASH</span><pre>/rostech-muffler:muffler</pre></div>
+    <div class="wheel-grips" aria-hidden="true"><i></i><i></i></div>
+  </div>
+</section>
+<p class="car-lede">Something flashes in the corner every few seconds while Claude works. You learn to ignore it, and it still wears you down. Muffler has Claude find it and quiet it, and the work keeps running.</p>
+<section class="car-tabs">
+  <div class="tabs" role="tablist" aria-label="Muffler">
+    <button class="tab on" role="tab" aria-selected="true" data-panel="radio" type="button">Team radio <em>1</em></button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="notes" type="button">Engineer's notes <em>5</em></button>
+    <button class="tab" role="tab" aria-selected="false" data-panel="pit" type="button">Pit stop</button>
+  </div>
+  <div class="panel" data-panel="radio"><div class="radio-row"><code>/rostech-muffler:muffler</code><span>finds what is flashing, popping up or beeping, and quiets it one thing at a time. You can also just say MUFFLER.</span><button class="btn btn-copy" type="button" data-copy="/rostech-muffler:muffler">Copy</button></div></div>
+  <div class="panel" data-panel="notes" hidden><details open><summary><span class="lap">L1</span>Day 1: six lines anyone can use</summary><div class="note-body"><p>You don't need the plugin for this part. Paste it into your own <code>~/.claude/CLAUDE.md</code>, on any computer:</p><pre class="term">## Keep my screen calm
+- Nothing you run may flash a window, pop up, beep or steal focus, unless I asked to see it.
+- Run tests, scripts and background jobs with no window and no sound. If a test must draw a window, draw it where I cannot see it.
+- Before you set up anything that repeats, make it run with no window, and tell me how often it runs.
+- Do not stop the work to get quiet. Keep the job and remove the noise.
+- Never hide anything that needs my answer.
+- Once in a while, ask me: is anything flashing or beeping?</pre><p><button class="btn btn-copy" type="button" data-copy="## Keep my screen calm
+- Nothing you run may flash a window, pop up, beep or steal focus, unless I asked to see it.
+- Run tests, scripts and background jobs with no window and no sound. If a test must draw a window, draw it where I cannot see it.
+- Before you set up anything that repeats, make it run with no window, and tell me how often it runs.
+- Do not stop the work to get quiet. Keep the job and remove the noise.
+- Never hide anything that needs my answer.
+- Once in a while, ask me: is anything flashing or beeping?">Copy</button></p><p>They are instructions, not a lock. Claude reads them at the start of each session, and a session can still slip.</p></div></details><details><summary><span class="lap">L2</span>What it does</summary><div class="note-body"><ul><li>Looks first and changes nothing: Claude's own jobs, your hooks, and anything on a schedule.</li><li>Tells you what it found, how often it runs and who put it there.</li><li>Saves a copy of the old setup, then changes only how the job runs. Same job, same schedule.</li><li>Asks you whether it is still flashing. Your eyes decide.</li><li>Never hides anything that is waiting for your answer.</li></ul></div></details><details><summary><span class="lap">L3</span>What it runs and sends</summary><div class="note-body"><p>Muffler is one skill, which is written instructions for Claude. It has no hooks, no scripts and no server, and it sends nothing anywhere. When you use it, Claude runs ordinary commands on your own machine through its normal tools, with your usual permission prompts.</p><p>On Windows it may offer to write a seven-line file that starts a scheduled job with no window.</p></div></details><details><summary><span class="lap">L4</span>Tests that open real windows (Windows only)</summary><div class="note-body"><p>Some tests have to draw a window. A separate tool in our repository runs them on a second desktop you can't see: <a href="https://github.com/DJPalefaceSD/rostech-mods/tree/main/tools/quiet-windows">quiet-windows</a>. It is not part of this plugin.</p></div></details><details><summary><span class="lap">L5</span>Install</summary><div class="note-body"><pre class="term">/plugin install rostech-muffler --marketplace DJPalefaceSD/rostech-mods</pre><p>More from Rostech: https://rostech.app</p><p>License: MIT.</p></div></details></div>
+  <div class="panel" data-panel="pit" hidden>
+    <div class="board-sign">
+      <p class="sign-step"><b>BOX 1</b> add the garage (once)</p><div class="copyrow"><code>/plugin marketplace add DJPalefaceSD/rostech-mods</code><button class="btn btn-copy" type="button" data-copy="/plugin marketplace add DJPalefaceSD/rostech-mods">Copy</button></div><p class="sign-step"><b>BOX 2</b> fit Muffler</p><div class="copyrow"><code>/plugin install rostech-muffler@rostech</code><button class="btn btn-copy" type="button" data-copy="/plugin install rostech-muffler@rostech">Copy</button></div>
+    </div>
+  </div>
+</section>
+<nav class="pager">
+  <a href="key-fob.html" style="--live: var(--medium)"><small>◀ P18</small><b>Key Fob</b></a>
+  <a href="index.html#grid" class="pager-home"><small>BACK TO</small><b>The grid</b></a>
+  <a href="oil.html" style="--live: var(--soft)"><small>P20 ▶</small><b>Oil</b></a>
+</nav>
+<!-- 🗄️ RETIRED 11 Oct 2026, his words: the footer line comes off every Rostech page. -->
+</div>
+<script src="site.js"></script>
+<footer class="legal">&copy; 2026 Ryan J Roskam &middot; Rostech</footer>
+</body>
+</html>

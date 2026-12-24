@@ -167,6 +167,15 @@
         "path": "plugins/key-fob"
       },
       "description": "Three one-word keywords: CLIP puts a value on your clipboard, POP opens a result in a new browser window, RESTATE says the last thing again, shorter."
+    },
+    {
+      "name": "rostech-muffler",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DJPalefaceSD/rostech-mods.git",
+        "path": "plugins/muffler"
+      },
+      "description": "Keeps your screen calm while Claude works: finds what is flashing, popping up or beeping, and quiets it without stopping the work."
     }
   ]
 }

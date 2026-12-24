@@ -29,7 +29,7 @@
     <div class="lights" id="lights"><span class="pod"><i></i><i></i></span><span class="pod"><i></i><i></i></span><span class="pod"><i></i><i></i></span><span class="pod"><i></i><i></i></span><span class="pod"><i></i><i></i></span></div>
     <p class="lights-say" id="lights-say">LIGHTS OUT AND AWAY WE GO</p>
     <div class="board">
-      <div><b>17</b><span>on track</span></div>
+      <div><b>19</b><span>on track</span></div>
       <div><b>2</b><span>in the garage</span></div>
       <div><b>4</b><span>compounds</span></div>
     </div>
@@ -58,10 +58,10 @@
 <section class="grid-sec" id="grid">
   <div class="sec-head"><h2><span class="h2-race">The grid</span><span class="h2-serif">every mod, in marketplace order</span></h2></div>
   <div class="tabs" role="tablist" aria-label="Tyre compound">
-    <button class="tab on" role="tab" aria-selected="true" data-filter="all" type="button"><span class="tyre tyre-all"><i></i>ALL</span><em>19</em></button><button class="tab" role="tab" aria-selected="false" data-filter="soft" type="button"><span class="tyre tyre-soft" title="SOFT · Gauges"><i></i>SOFT · Gauges</span><em>5</em></button><button class="tab" role="tab" aria-selected="false" data-filter="medium" type="button"><span class="tyre tyre-medium" title="MEDIUM · Controls"><i></i>MEDIUM · Controls</span><em>6</em></button><button class="tab" role="tab" aria-selected="false" data-filter="hard" type="button"><span class="tyre tyre-hard" title="HARD · Cabin"><i></i>HARD · Cabin</span><em>6</em></button><button class="tab" role="tab" aria-selected="false" data-filter="inter" type="button"><span class="tyre tyre-inter" title="INTER · Security"><i></i>INTER · Security</span><em>2</em></button>
+    <button class="tab on" role="tab" aria-selected="true" data-filter="all" type="button"><span class="tyre tyre-all"><i></i>ALL</span><em>21</em></button><button class="tab" role="tab" aria-selected="false" data-filter="soft" type="button"><span class="tyre tyre-soft" title="SOFT · Gauges"><i></i>SOFT · Gauges</span><em>5</em></button><button class="tab" role="tab" aria-selected="false" data-filter="medium" type="button"><span class="tyre tyre-medium" title="MEDIUM · Controls"><i></i>MEDIUM · Controls</span><em>7</em></button><button class="tab" role="tab" aria-selected="false" data-filter="hard" type="button"><span class="tyre tyre-hard" title="HARD · Cabin"><i></i>HARD · Cabin</span><em>7</em></button><button class="tab" role="tab" aria-selected="false" data-filter="inter" type="button"><span class="tyre tyre-inter" title="INTER · Security"><i></i>INTER · Security</span><em>2</em></button>
   </div>
-  <p class="tab-say" id="tab-say">All 19 mods. Pick a tyre to see one family.</p>
-  <div class="official-head" id="official"><h3><span class="official-check" aria-hidden="true">✔</span> Official · in Anthropic's plugin directory <em>6</em></h3><p>These 6 passed Anthropic's review and are listed in the Claude Code plugin directory, as of Oct 11, 2026.</p></div>
+  <p class="tab-say" id="tab-say">All 21 mods. Pick a tyre to see one family.</p>
+  <div class="official-head" id="official"><h3><span class="official-check" aria-hidden="true">✔</span> Official · in Anthropic's plugin directory <em>6</em></h3><p>These 6 passed Anthropic's review and are listed in the Claude Code plugin directory, as of Dec 24, 2026.</p></div>
   <div class="tower" id="tower">
 <a class="tower-row" href="gas-gauge.html" data-compound="soft" style="--live: var(--soft)">
     <span class="pos">P1</span>
@@ -112,7 +112,7 @@
     <span class="flag flag-green">ON TRACK</span>
   </a>
   </div>
-  <div class="official-head rest-head"><h3>The rest of the grid <em>13</em></h3><p>Built by Rostech and installed from our own garage. Not in Anthropic's directory yet.</p></div>
+  <div class="official-head rest-head"><h3>The rest of the grid <em>15</em></h3><p>Built by Rostech and installed from our own garage. Not in Anthropic's directory yet.</p></div>
   <div class="tower" id="tower-rest">
 <a class="tower-row" href="radio.html" data-compound="hard" style="--live: var(--hard)">
     <span class="pos">P4</span>
@@ -202,8 +202,24 @@
     <span class="ver">v0.1.2</span>
     <span class="flag flag-green">ON TRACK</span>
   </a>
-<a class="tower-row" href="oil.html" data-compound="soft" style="--live: var(--soft)">
+<a class="tower-row" href="key-fob.html" data-compound="medium" style="--live: var(--medium)">
     <span class="pos">P18</span>
+    <span class="livery"></span>
+    <span class="tower-name"><b>Key Fob</b><small>Three one-word keywords: CLIP puts a value on your clipboard, POP opens a result in a new browser window, and RESTATE makes Claude say the last thing again, shorter. Skills only: no hooks, no scripts, nothing sent anywhere.</small></span>
+    <span class="tyre tyre-medium tyre-sm" title="MEDIUM · Controls"><i></i>Controls</span>
+    <span class="ver">v0.1.0</span>
+    <span class="flag flag-green">ON TRACK</span>
+  </a>
+<a class="tower-row" href="muffler.html" data-compound="hard" style="--live: var(--hard)">
+    <span class="pos">P19</span>
+    <span class="livery"></span>
+    <span class="tower-name"><b>Muffler</b><small>Something keeps flashing on your screen while Claude works? Muffler finds the pop-ups, windows and beeps and quiets them, and the work keeps running. Skill only: no hooks, no scripts, nothing sent anywhere.</small></span>
+    <span class="tyre tyre-hard tyre-sm" title="HARD · Cabin"><i></i>Cabin</span>
+    <span class="ver">v0.1.0</span>
+    <span class="flag flag-green">ON TRACK</span>
+  </a>
+<a class="tower-row" href="oil.html" data-compound="soft" style="--live: var(--soft)">
+    <span class="pos">P20</span>
     <span class="livery"></span>
     <span class="tower-name"><b>Oil</b><small>An oil gauge above the prompt: this week's Fable use, beside Gas Gauge.</small></span>
     <span class="tyre tyre-soft tyre-sm" title="SOFT · Gauges"><i></i>Gauges</span>
@@ -211,7 +227,7 @@
     <span class="flag flag-pit">IN THE GARAGE</span>
   </a>
 <a class="tower-row" href="steering-wheel.html" data-compound="medium" style="--live: var(--medium)">
-    <span class="pos">P19</span>
+    <span class="pos">P21</span>
     <span class="livery"></span>
     <span class="tower-name"><b>Steering Wheel</b><small>Steer Claude mid-turn with one chord. /steering-wheel sets Ctrl+X Ctrl+X to send a waiting message right away, and the hint under the prompt says so.</small></span>
     <span class="tyre tyre-medium tyre-sm" title="MEDIUM · Controls"><i></i>Controls</span>
